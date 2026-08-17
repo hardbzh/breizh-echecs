@@ -1,2 +1,1 @@
-# breizh-echecs
-échec
+# breizh
